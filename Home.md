@@ -57,7 +57,7 @@
 		  var msg1="null";
 		  window.gameInstance.SendMessage('GetParentLinkInfo', 'GetValue',msg1);
 		 }
-	},	
-   };
-   mergeInto(LibraryManager.library,GetLabInfo);
+	   },	
+        };
+        mergeInto(LibraryManager.library,GetLabInfo);
 
